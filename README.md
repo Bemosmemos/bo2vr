@@ -1,27 +1,27 @@
 <p align="center">
-  <a href="https://youtube.com/watch?v=leUQVHpU9vk"><img src="assets/hero.webp" width="100%" alt="BO2VR. The campaign, in your hands. Unofficial VR mod for Black Ops II"></a>
+  <a href="https://youtube.com/watch?v=leUQVHpU9vk"><img src="hero.webp" width="100%" alt="BO2VR. The campaign, in your hands. Unofficial VR mod for Black Ops II"></a>
 </p>
 
 <p align="center">
-  <a href="https://youtube.com/watch?v=leUQVHpU9vk"><img src="assets/btn-trailer.png" height="46" alt="Watch the trailer"></a>&nbsp;
-  <a href="../../releases"><img src="assets/btn-download.png" height="46" alt="Download: coming soon"></a>&nbsp;
-  <a href="docs/CONTROLS.md"><img src="assets/btn-controls.png" height="46" alt="Controls"></a>
+  <a href="https://youtube.com/watch?v=leUQVHpU9vk"><img src="btn-trailer.png" height="46" alt="Watch the trailer"></a>&nbsp;
+  <a href="../../releases"><img src="btn-download.png" height="46" alt="Download: coming soon"></a>&nbsp;
+  <a href="CONTROLS.md"><img src="btn-controls.png" height="46" alt="Controls"></a>
 </p>
 
 <h3 align="center">You finished Black Ops II on a screen. Now go back and stand in it.</h3>
 
-<img src="assets/reload.jpg" width="100%" alt="Reload with your hands: pulling the magazine out of a rifle on a rooftop">
+<img src="reload.jpg" width="100%" alt="Reload with your hands: pulling the magazine out of a rifle on a rooftop">
 
 **Rip the mag out. Grab a fresh one off your belt. Slam it in. Rack the bolt.** Shotguns and revolvers load round by round. Forget to rack it and all you get is a click.
 
 <p align="center">
-  <img src="assets/scope.jpg" width="48.5%" alt="No aim button: firing with an eye behind the rifle scope">
-  <img src="assets/pistol.jpg" width="48.5%" alt="Grip it, fire it: a pistol held in both hands">
+  <img src="scope.jpg" width="48.5%" alt="No aim button: firing with an eye behind the rifle scope">
+  <img src="pistol.jpg" width="48.5%" alt="Grip it, fire it: a pistol held in both hands">
 </p>
 
 **Put your eye to the scope and you're aiming.** Two hands and the stock on your shoulder keep it steady. One hand, and it kicks.
 
-<img src="assets/point.jpg" width="100%" alt="Shoot where you point: aiming a rifle through a doorway at an enemy">
+<img src="point.jpg" width="100%" alt="Shoot where you point: aiming a rifle through a doorway at an enemy">
 
 **Bullets leave the barrel.** Hold it over cover, round a corner or at your hip. They go where the gun points.
 
@@ -33,7 +33,7 @@
 - 🔪 **Side:** your knife. Stab, slash, or just punch them
 - 💀 **The ground:** their guns. Reach down and take one
 
-<img src="assets/fight.jpg" width="100%" alt="You're in it now: an enemy with a machete leaping at you">
+<img src="fight.jpg" width="100%" alt="You're in it now: an enemy with a machete leaping at you">
 
 ## Can I play it yet?
 
@@ -47,7 +47,7 @@
 > **Campaign only.** Don't try it in Multiplayer or official Zombies. They have anti-cheat, and you could get banned.
 
 <p align="center">
-  <a href="docs/INSTALL.md">Install and fixes</a> · <a href="docs/CONTROLS.md">Controls</a> · <a href="CHANGELOG.md">What's new</a> · <a href="../../issues">Report a bug</a>
+  <a href="INSTALL.md">Install and fixes</a> · <a href="CONTROLS.md">Controls</a> · <a href="CHANGELOG.md">What's new</a> · <a href="../../issues">Report a bug</a>
 </p>
 
 <p align="center"><sub>

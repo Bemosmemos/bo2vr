@@ -1,12 +1,12 @@
 # Install and fixes
 
-[← Back to the main page](../README.md)
+[← Back to the main page](README.md)
 
 *There is no public download yet. These steps are for the first public build.*
 
 ## Install
 
-1. Download the newest zip from [Releases](../../../releases). Extract it to its own folder, not into the game folder.
+1. Download the newest zip from [Releases](../../releases). Extract it to its own folder, not into the game folder.
 2. Connect your headset to the PC. With a Quest, use Virtual Desktop.
 3. Run `BO2VR.exe` and press **START VR**.
 4. Put the headset on. Leave the launcher open while you play.
@@ -52,7 +52,7 @@ Press **PREPARE HD TEXTURES** in the launcher. The first press shows the time an
 
 1. Close the game and **don't start it again yet**. The log starts over each time.
 2. Take `bo2vr.log` from the BO2VR folder, and `bo2vr_crash.log` if it crashed. Check them for anything private.
-3. [Open an issue](../../../issues) with the logs, your headset, graphics card and mission.
+3. [Open an issue](../../issues) with the logs, your headset, graphics card and mission.
 
 > [!CAUTION]
 > Never post `bo2vr_parts.bin`. It holds code from the game.
