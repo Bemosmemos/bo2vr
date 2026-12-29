@@ -1,6 +1,6 @@
 # Controls
 
-[← Back to the main page](README.md)
+[← Back to the main page](../README.md)
 
 For right-handed play on Quest Touch controllers. Your **gun hand** holds the weapon, your **free hand** is the other one. Left-handed mode is in the settings.
 
