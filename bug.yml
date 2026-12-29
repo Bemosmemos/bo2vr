@@ -1,0 +1,26 @@
+name: Bug report
+description: Something is broken or looks wrong
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Copy `bo2vr.log` **before** starting the game again, because the log starts over. Never attach `bo2vr_parts.bin` or game files."
+  - type: input
+    id: setup
+    attributes:
+      label: BO2VR version, headset and graphics card
+      placeholder: "0.32.2, Quest 3 with Virtual Desktop, RX 7800 XT"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and in which mission?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "Drop bo2vr.log here, and bo2vr_crash.log if it crashed. Check them for private details first."

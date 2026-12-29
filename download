@@ -1,0 +1,17 @@
+# Made from the game's own files or code: never publish
+textures/
+guns/
+bo2vr_parts.bin
+*.ipak
+*.ff
+*.dmp
+# Logs, personal settings and songs
+*.log
+/bo2vr.ini
+music/
+# Builds go on the Releases page
+build/
+*.exe
+*.dll
+*.o
+*.zip
